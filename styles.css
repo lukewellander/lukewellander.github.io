@@ -600,6 +600,56 @@ textarea {
 }
 
 /* --------------------------------------------------------------------------
+   Themes
+   -------------------------------------------------------------------------- */
+
+.themes-section {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(circle at 50% 0, rgba(100, 210, 255, 0.08), transparent 38%),
+    var(--surface);
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 40px 32px;
+  align-items: start;
+}
+
+.theme-card {
+  margin: 0;
+  text-align: center;
+}
+
+.theme-card .device {
+  max-width: 220px;
+  margin: 0 auto;
+  padding: 5px;
+  border-radius: 34px;
+}
+
+.theme-card .device img {
+  border-radius: 29px;
+}
+
+.theme-card figcaption {
+  max-width: 230px;
+  margin: 15px auto 0;
+}
+
+.theme-card h3 {
+  font-size: 18px;
+}
+
+.theme-card p {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* --------------------------------------------------------------------------
    Apple Watch
    -------------------------------------------------------------------------- */
 
@@ -1118,6 +1168,10 @@ details[open] .faq-plus {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .theme-grid {
+    gap: 32px 20px;
+  }
+
   .watch-grid {
     grid-template-columns: 1fr;
     gap: 32px;
@@ -1253,6 +1307,27 @@ details[open] .faq-plus {
 
   .screen-card .device,
   .screen-card figcaption {
+    max-width: none;
+  }
+
+  .theme-grid {
+    display: flex;
+    gap: 16px;
+    margin-right: -18px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .theme-card {
+    flex: 0 0 min(70%, 220px);
+    scroll-snap-align: start;
+  }
+
+  .theme-card .device,
+  .theme-card figcaption {
     max-width: none;
   }
 

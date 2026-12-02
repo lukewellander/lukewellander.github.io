@@ -17,7 +17,7 @@ Marketing site for MyFit, an iPhone and Apple Watch workout tracker, published w
 - `styles.css` — shared styles
 - `script.js` — navigation and small interactions
 - `assets/` — app icon, original screenshots, and optimized web screenshots
-- `assets/screenshots/` — resized screenshots used on the site
+- `assets/screenshots/` — resized screenshots used on the site, including the 1.12 set
 - `assets/juggler/` — Juggler icon, sprites, and the Press Start 2P font (SIL OFL 1.1)
 
 ## Local preview
