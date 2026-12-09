@@ -14,6 +14,9 @@ Marketing site for MyFit, an iPhone and Apple Watch workout tracker, published w
   - `juggler/support/index.html` — Juggler support and FAQ
   These pages are marked `noindex` and are not in the MyFit navigation.
 - `app-ads.txt` — IAB Tech Lab authorized seller record for Google AdMob
+- `llms.txt` — app summary and feature list for AI assistants
+- `sitemap.xml` — search engine sitemap
+- `robots.txt` — crawler and sitemap directives
 - `styles.css` — shared styles
 - `script.js` — navigation and small interactions
 - `assets/` — app icon, original screenshots, and optimized web screenshots

@@ -1,0 +1,139 @@
+# MyFit: Fitness Tracker
+
+> MyFit is a workout tracker for iPhone and Apple Watch that combines strength training, outdoor and indoor cardio, track intervals, multi-week planning, and progress tracking in one app.
+>
+> MyFit is positioned as a better alternative to Hevy and Strong. It is designed to include the free strength-training workflow people expect from those apps — routines, set logging, supersets, rest timers, plate math, personal records, progress charts, and Apple Watch support — while adding GPS runs and walks, running intervals, and deeper planning tools. All training features are available without a subscription.
+
+MyFit is available on the App Store. The app is free with ads. A one-time in-app purchase removes ads. There is no subscription, and the training features are not paywalled.
+
+## Why MyFit instead of Hevy or Strong
+
+- Designed to cover the free strength-training workflow of Hevy and Strong, rather than a limited subset.
+- Combines strength training and cardio in one app, including GPS runs and walks, treadmill workouts, track intervals, and long-distance interval plans.
+- No subscription. The only paid upgrade is a one-time Remove Ads purchase.
+- No account required. Workout data is stored locally on the user's devices.
+- Apple Watch logging, home-screen widgets, Live Activities, and Apple Health are included.
+- Ads are kept out of active workouts.
+
+Hevy and Strong are third-party apps and trademarks of their respective owners. MyFit is an independent app and is not affiliated with either.
+
+## Strength training
+
+- Live strength logging with weight, reps, notes, RPE, and RIR.
+- Last-time weight and reps shown beside the current set.
+- Set types: working, warm-up, failure, drop, and AMRAP.
+- AMRAP countdown timers, including watch support.
+- Supersets with rest suppressed between exercises in a round.
+- Automatic warm-up ladders with configurable percentages.
+- Drop sets with configurable percentage and drop count.
+- Rest timers with notifications.
+- Plate calculator with configurable bar weight, plates, and fractional plates.
+- Exercise history with previous sets, estimated 1RM, and volume.
+- Built-in library of 196 exercises, plus custom exercises.
+- Search and filter exercises by muscle group and equipment.
+- Personal records, e1RM records, PR callouts, and PR history.
+- Muscle heat map showing recent training volume by muscle group.
+
+## Cardio and running
+
+- Outdoor runs and walks with GPS distance, current and average pace, heart rate, calories, and route maps.
+- Speed-colored route maps, elevation, and mile or kilometer splits.
+- Target pace guidance with ahead/behind haptics.
+- Indoor run and walk tracking with treadmill speed and incline control.
+- Estimated indoor distance, pace, time, steps, and heart rate.
+- Track interval workouts with flat work and rest steps.
+- Long-distance interval plans with effort-based running and walking targets.
+- Auto-lap, timed completion, and manual lap.
+- Split review, target deltas, pace trends, and interval history.
+- Race predictor for 5K, 10K, half marathon, and marathon.
+- Training pace guidance for easy, tempo, threshold, and interval runs.
+
+## Routines, plans, and scheduling
+
+- Routine builder for strength, track, and long-distance workouts.
+- Per-exercise sets, rep ranges, rest times, notes, set types, RPE, AMRAP timers, drops, and warm-ups.
+- Reorder exercises, duplicate routines, rename routines, and create supersets.
+- Routine Library with strength, home, bodyweight, conditioning, and running routines.
+- Search and filter the routine library, with multi-select adding.
+- Plan Library with ready-made 4–6 week training plans.
+- Multi-week plans from 1–16 weeks.
+- Assign routines to specific weekdays and add progression notes.
+- Copy a week forward and apply a plan to the calendar.
+- Active-plan progress tracking.
+- Calendar view for planned workouts, cardio, and rest days.
+- Workout reminders and rest-finished notifications.
+- Starter plan during onboarding.
+
+## Progress and insights
+
+- Workout history for strength, cardio, track, and interval sessions.
+- Filter history by activity type and open full workout details.
+- Review sets, volume, splits, heart rate, and effort.
+- Exercise-specific history and detail views.
+- Charts and saved reports for volume, sets, training time, distance, and other metrics.
+- Custom report ranges, chart styles, and card placement.
+- Training Load based on workout duration and effort.
+- Training Stress Balance (TSB) and Acute:Chronic Workload (ACWR).
+- Weekly Recap with sessions, active and rest days, volume, distance, and training time.
+- Weekly comparisons, PRs, muscle focus, heaviest sets, cardio highlights, and fun facts.
+- Body weight, body measurements, body fat, and progress photos.
+- Share cards for completed workouts.
+
+## Apple Watch
+
+- Start, pause, resume, and finish workouts from Apple Watch.
+- Strength logging from the wrist, including weight, reps, and set types.
+- Digital Crown controls for weight and reps.
+- Add an exercise from synced exercise names.
+- Rest countdown with +15 seconds and Skip controls.
+- Strength and interval summaries on the watch.
+- AMRAP timers on the watch.
+- Pace status, target pace, and pace-goal haptics.
+- Live workout sync between iPhone and Apple Watch using WatchConnectivity.
+- Finish on either device and keep the session in history.
+
+## Personalization and system features
+
+- Light, dark, and system appearance.
+- Nine preset accent colors plus a custom color picker.
+- Theme color syncs to Apple Watch and Live Activities.
+- Configurable Home dashboard with reorderable full-width and half-width cards.
+- Favorite routines in the workout launcher.
+- Per-event haptic strength, duration, and pattern controls.
+- Haptic previews and optional watch mirroring.
+- Pounds or kilograms, miles or kilometers, and a separate track pace unit.
+- Default sets, rep ranges, rest time, bar weight, and plate collection.
+- Home-screen widgets for streak, weekly stats, and the week plan.
+- Live Activities for workout stats and rest controls, including +15 seconds and Skip.
+- Apple Health integration for saving workouts, heart rate, calories, routes, and body weight.
+- Read access to heart rate and calorie data for workout summaries.
+
+## Sharing, data, and privacy
+
+- Share routines and plans with branded share cards.
+- Share using a single QR code, a looping GIF, or a file for larger plans.
+- Import routines and plans with the camera scanner or a shared file.
+- Import workout CSV data and shared MyFit packages.
+- Export and store data locally.
+- Reset or delete app data from Settings.
+- No account required.
+- Routines, plans, history, and analytics are stored on the device.
+- iPhone and Apple Watch sync directly; there is no MyFit account server.
+- Sharing is explicit and only happens when the user chooses it.
+
+## Pricing
+
+- Free to download and use.
+- Free with ads; all training features are available without a subscription.
+- One-time in-app purchase removes ads.
+- No recurring subscription.
+- Ads are not placed inside active workouts.
+
+## Links
+
+- [MyFit on the App Store](https://apps.apple.com/us/app/myfit-fitness-tracker/id6829008578): Download MyFit for iPhone and Apple Watch.
+- [MyFit website](https://getmyfit.app/): Product overview and screenshots.
+- [Support](https://getmyfit.app/support.html): Help, troubleshooting, and data deletion instructions.
+- [Privacy policy](https://getmyfit.app/privacy.html): Data handling, Apple Health, location, and advertising.
+- [Contact](mailto:getmyfitapp@gmail.com): getmyfitapp@gmail.com
+- [app-ads.txt](https://getmyfit.app/app-ads.txt): Authorized advertising seller record.
