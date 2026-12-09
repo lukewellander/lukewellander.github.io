@@ -8,6 +8,7 @@ Marketing site for MyFit, an iPhone and Apple Watch workout tracker, published w
 - `support.html` — support and common questions
 - `privacy.html` — privacy policy
 - `404.html` — not-found page
+- `compare/hevy/index.html` — MyFit vs Hevy comparison page, intentionally unlinked from site navigation and discoverable through the sitemap and `llms.txt`
 - `juggler/` — intentionally unlinked pages for the separate game Juggler:
   - `juggler/index.html` — game overview
   - `juggler/privacy/index.html` — Juggler privacy policy
